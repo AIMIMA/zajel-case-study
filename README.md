@@ -98,4 +98,3 @@ The split is deliberate: the things that would hurt if they leaked (the Facebook
 - Zajel automates publishing on accounts the user controls and is not affiliated with or endorsed by Meta. It is a productivity tool for people who already do this work by hand.
 - The AI studio sends the draft text the user submits. Nothing else.
 - The source is private because this is a product I sell, not a sample. Ask and I will walk through the code, the schema or the pacing logic directly.
-
