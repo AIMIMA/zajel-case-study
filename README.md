@@ -6,19 +6,19 @@
 
 ## Screens
 
-![Publish screen: one advert, three variants, the group list and the post preview](zajel-publish.jpg)
+![Publish screen: one advert, three variants, the group list and the post preview](https://github.com/user-attachments/assets/180e37ec-d9ec-42f8-8d0b-4d664832348e)
 
 **Publish.** One advert, three variants (A, B, C), the target groups and a preview per variant, with the campaign counter running in the header.
 
-![Copy studio: generating five variants with the facts locked](zajel-studio.jpg)
+![Copy studio: generating five variants with the facts locked](https://github.com/user-attachments/assets/3ce089a2-6588-4f64-a145-a7349ff59636)
 
 **Copy studio.** Five variants from one draft. The studio rewrites the wording around prices, numbers and contact details it will not touch.
 
-![Group lists with per-group publish status](zajel-groups.jpg)
+![Group lists with per-group publish status](https://github.com/user-attachments/assets/84259a67-f5ad-409c-9b4e-3a38df91be18)
 
 **Groups.** Synced groups with lists and filters, and a status per group: fine, waiting for admin approval, rejected.
 
-![Campaign tracking with countdown, pacing and per-post links](zajel-campaign.jpg)
+![Campaign tracking with countdown, pacing and per-post links](https://github.com/user-attachments/assets/bf01aaca-c226-4fc0-b209-3a3658afc997)
 
 **Campaign tracking.** Live countdown, per-group status, pacing controls, and the link to each published post.
 
